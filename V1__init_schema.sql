@@ -1,6 +1,5 @@
 CREATE DATABASE devops_db;
--- Connect to the database (PostgreSQL only)
-\c devops_db
+-- Connect to the database (PostgreSQL only) \c devops_db
 CREATE TABLE users (
     id SERIAL PRIMARY KEY,
     username VARCHAR(50) NOT NULL,
